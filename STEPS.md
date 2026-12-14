@@ -289,13 +289,13 @@ Even if the cloned project folder is moved or deleted, the running container kee
 > Place the images in a `screenshots/` folder in the repository (rename the paths below if your file names differ).
 
 ### 1. Container Running (`docker ps`)
-<img width="1280" alt="docker ps output" src="screenshots/docker-ps.png" />
+<img width="1920" height="967" alt="Screenshot From 2026-12-14 21-56-42" src="https://github.com/user-attachments/assets/9789cbba-fc9e-4e45-ab93-b2161a6e3331" />
+
 
 ### 2. Portfolio Live at the EC2 Public IP
-<img width="1280" alt="Website in browser" src="screenshots/website-live.png" />
+<img width="1920" height="1033" alt="Screenshot From 2026-12-14 21-54-50" src="https://github.com/user-attachments/assets/b7e7d19a-8a52-458b-9a0d-c6c277c30d7e" />
 
-### 3. Dockerfile in the GitHub Repository
-<img width="1280" alt="Dockerfile on GitHub" src="screenshots/dockerfile-github.png" />
+
 
 ---
 
