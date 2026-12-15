@@ -9,6 +9,7 @@ A hands-on Cloud & DevOps lab: deploying a static portfolio website on an AWS EC
 ![GitHub](https://img.shields.io/badge/GitHub-Source-181717?logo=github&logoColor=white)
 
 ---
+**LinkedIn Post** [Here](https://lnkd.in/p/dUxyYrtt)
 
 ## Table of Contents
 
